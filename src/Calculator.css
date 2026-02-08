@@ -1,0 +1,46 @@
+.calculator {
+  width: 260px;
+  margin: 40px auto;
+  padding: 15px;
+  background: #222;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+}
+
+.display {
+  background: black;
+  padding: 15px;
+  font-size: 24px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background: orange;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkorange;
+}
